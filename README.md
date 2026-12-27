@@ -13,6 +13,8 @@ Because I'm paranoid (I'm working in a big European bank as a security officer/e
 Secondly, like every commercial program, you can't access the source code to audit it, and the documentation is often too incomplete for auditing purposes. 
 And, at last, in the unlikely case of the company disappear, or if the executable files are lost or too old to be used, you may want a program to decrypt your files. That's what is done here.
 
+> **Update:** that case is no longer hypothetical. In late 2022 Dropbox acquired Boxcryptor's technology, and Boxcryptor stopped being offered to new individual users. If you still have files encrypted with Boxcryptor, export your `.bckey` file now (see below) while your account still works, then decrypt what you need with this program. If you are looking for a tool to replace it, [this comparison of Boxcryptor alternatives](https://www.priviy.com/en/blog/boxcryptor-alternatives) covers the overlay option (Cryptomator) and natively encrypted clouds.
+
 ### Is there an official program for that?
 Of course, the Boxcryptor solution encrypts and decrypts the files _on the fly_, and seems to work well. But as I've said, you can't audit the code. To prevent this, the editor published a decryptor (in Java and C++) here:
 * https://github.com/secomba/boxcryptor-single-file-decryptor
